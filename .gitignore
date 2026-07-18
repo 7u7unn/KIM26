@@ -1,0 +1,11 @@
+# Google API credentials (private keys)
+API/docs.json
+API/drive.json
+
+# Python caches
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.ipynb_checkpoints/
